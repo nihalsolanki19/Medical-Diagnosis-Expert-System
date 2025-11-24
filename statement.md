@@ -1,0 +1,1 @@
+A very simple Medical Diagnosis Expert System in Python. The program asks the user basic health-related questions (yes/no) about common symptoms and suggests a possible illness based on simple if-else rules. This is a beginner-level, educational project to demonstrate rule-based reasoning in expert systems. Not intended for real medical use.
